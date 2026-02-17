@@ -1,0 +1,37 @@
+1.In comparing strings,will it also consider length for 
+Deenavali. SS 09:47 PM 
+Python compares character by character, not by length first.
+Example: "cat" > "car"
+
+Python checks:
+
+c vs c → same
+
+a vs a → same
+
+t vs r → t is bigger 
+
+So result is True
+
+Logical OR uses or, not +
+
+True or False   # True
+Length is checked only if all compared characters are same.
+
+
+2)  + is arithmetic addition, not logical OR.
+
+In Python:
+
+True = 1
+
+False = 0
+So: True + True     # 2
+True + False   # 1
+
+
+| Type   | Operator | Meaning     |
+| ------ | -------- | ----------- |
+| bool   | `+`      | arithmetic  |
+| bool   | `or`     | logical     |
+| string | `+`      | concatenate |
